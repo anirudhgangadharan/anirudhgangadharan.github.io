@@ -88,22 +88,6 @@
             </ul>
         </div>
 
-         <div class="item">
-            <h3>
-                <a href="https://anirudhgangadharan.github.io/ecg-echo/" target="_blank">
-                    ECG is All You Need
-                </a>
-                <span class="project-tags">[Clinical Study — n=311]</span>
-            </h3>
-            <span class="date">Co-Investigator</span>
-            <ul>
-                <li>Demonstrated first proof-of-concept for cross-modal cardiac inference: LLM-generated echocardiographic reports from 12-lead ECG images alone, without fine-tuning.</li>
-                <li>Retrospective analysis of 311 paired ECG–echocardiogram cases comparing three LLMs against cardiologist gold standard.</li>
-                <li>Best model achieved r=0.394 (p&lt;0.001) for ejection fraction prediction, with 64% of estimates within ±5% of true values.</li>
-                <li>Aimed at democratizing cardiac imaging in resource-constrained settings where echocardiography is unavailable.</li>
-            </ul>
-        </div>
-
         <div class="item">
             <h3>
                 <a href="https://anirudhgangadharan.github.io/ecg-echo-dl/" target="_blank">
@@ -113,14 +97,12 @@
             </h3>
             <span class="date">Co-Investigator</span>
             <ul>
-                <li>Trained a multi-task EfficientNet-B3 ensemble to predict ejection fraction and regional wall-motion abnormality directly from photographed 12-lead ECGs.</li>
-                <li>Three-stage transfer learning (ImageNet → PTB-XL 21,430 ECGs → 500 paired records) with inverse-density loss weighting and out-of-fold cross-validation.</li>
-                <li>Severe-EF detection AUROC 0.76, RWMA screen AUROC 0.70; best folds reach 0.83–0.86. Diagnosed and fixed shortcut-learning and regression-to-the-mean failure modes via Grad-CAM.</li>
-                <li>Deployed as a multilingual WhatsApp triage tool with a public Hugging Face demo.</li>
+                <li>Multi-task EfficientNet-B3 ensemble predicting ejection fraction and regional wall-motion abnormality from photographed 12-lead ECGs; severe-EF AUROC 0.76. Deployed as a multilingual WhatsApp triage tool.</li>
+                <li>Builds on <a href="https://anirudhgangadharan.github.io/ecg-echo/" target="_blank">ECG is All You Need</a> (n=311): LLM-generated echocardiographic reports from ECG images alone, best r=0.394 for ejection fraction.</li>
             </ul>
         </div>
-        
-       <div class="item">
+
+        <div class="item">
             <h3>
                 <a href="https://anirudhgangadharan.github.io/hemoglobin-ai/" target="_blank">
                     HemoglobinAI
@@ -129,14 +111,11 @@
             </h3>
             <span class="date">Principal Investigator</span>
             <ul>
-                <li>Developed a multimodal machine learning pipeline for non-invasive hemoglobin estimation using smartphone imaging.</li>
-                <li>Compared palpebral conjunctiva and buccal mucosa images in 600 pregnant women using standardized color calibration.</li>
-                <li>Implemented YOLOv8-based segmentation and evaluated seven regression models with 5-fold cross-validation.</li>
-                <li>Demonstrated marginally superior predictive performance using palpebral conjunctiva imaging.</li>
+                <li>Smartphone imaging pipeline for non-invasive hemoglobin estimation, comparing palpebral conjunctiva and buccal mucosa images in 600 pregnant women.</li>
+                <li>Palpebral conjunctiva imaging performed marginally better.</li>
             </ul>
-        </div>    
-    
-        
+        </div>
+
         <div class="item">
             <h3>
                 <a href="https://anirudhgangadharan.github.io/eyescope-ai-research/" target="_blank">
@@ -158,9 +137,7 @@
             <h3>LumiSleep <span class="project-tags">[Software]</span></h3>
             <span class="date">Product Development and Co-ordination</span>
             <ul>
-                <li>Top 10 in Manipal Med tech hackathon 2025, pre-incubated at Manipal Bioincubator.</li>
-                <li>Led an inter-disciplinary team of engineers, biotech students , medical students, data-science psychiatry majors from UT Austin Texas, IIT Madras, Grant Medical College etc. </li>
-                <li> We built a working prototype of the software and tested it on users for feedback.</li>                
+                <li>Top 10 in Manipal Med tech hackathon 2025, pre-incubated at Manipal Bioincubator; led an interdisciplinary team to a working prototype tested with users.</li>
             </ul>
         </div>
 
@@ -168,9 +145,7 @@
             <h3>DoctorsAI</h3>
             <span class="date">Advisory Board Member</span>
             <ul>
-                <li>Led national scaling of student wings and physician community from 500 to 5000+ members worldwide.</li>
-                <li>Moderated panels, co-ordinated across various stakeholders and worked on couple of Health AI projects</li>
-                <li>Helped organise the DoctorsAI Global Summit 2025.</li>
+                <li>Led national scaling of student wings and physician community from 500 to 5000+ members; helped organise the DoctorsAI Global Summit 2025.</li>
             </ul>
         </div>
     </section>
@@ -185,32 +160,6 @@
                 and the type of injury to work out where to send a patient. Still a simulation.
             </p>
         </div>
-
-        <div class="item">
-            <h3><a href = "https://github.com/anirudhgangadharan/diphea">Diphea</a></h3>
-            <p>
-                Working on an Android app that measures how you touch and move your phone.
-                It turns those movements into features and compares them with your own baseline.
-                A work in progress.
-            </p>
-        </div>
-
-        <div class="item">
-            <h3><a href = "https://github.com/anirudhgangadharan/neula">Neula</a></h3>
-            <p>
-                A desktop experiment with typing rhythm and mouse movements. It looks at
-                timing and movement patterns, learns a personal baseline and flags changes.
-                The data stays on your computer.
-            </p>
-        </div>
-
-        <div class="item">
-            <h3><a href="https://github.com/anirudhgangadharan/spectral-manifold">Spectral Manifold</a></h3>
-            <p>
-                A small experiment with sound and 3D visuals. It takes audio from the
-                microphone and makes the shapes move with it.
-            </p>
-        </div>
     </section>
 
     <section>
@@ -222,12 +171,8 @@
                 <em>Journal of Clinical and Scientific Research</em>. 2025;14(3):203&ndash;208. Review article. DOI: 10.4103/jcsr.jcsr_130_25.
             </li>
             <li>
-                <strong>AI in Cardiovascular Medicine: Wearables & Real-time Monitoring.</strong><br>
-                <em><a href="https://jaypeebrothers.com/products/ai-in-medicine-clinical-updates-physician-perspectives-by-amit-kumar-dey" target="_blank" rel="noopener"> AI in Medicine: Clinical Updates & Physician Perspectives</a></em> (Jaypee Publications, 2025). ISBN: 9789372020472.  
-            </li>
-            <li>
-                <strong>Future Directions & Innovations in AI for Medicine.</strong><br>
-                <em><a href="https://jaypeebrothers.com/products/ai-in-medicine-clinical-updates-physician-perspectives-by-amit-kumar-dey" target="_blank" rel="noopener"> AI in Medicine: Clinical Updates & Physician Perspectives</a></em> (Jaypee Publications, 2025). Primary Author. 
+                <strong>Book chapters:</strong> AI in Cardiovascular Medicine: Wearables &amp; Real-time Monitoring; Future Directions &amp; Innovations in AI for Medicine (primary author).<br>
+                <em><a href="https://jaypeebrothers.com/products/ai-in-medicine-clinical-updates-physician-perspectives-by-amit-kumar-dey" target="_blank" rel="noopener">AI in Medicine: Clinical Updates &amp; Physician Perspectives</a></em> (Jaypee Publications, 2025). ISBN: 9789372020472.
             </li>
             <li>
                 <strong>ECG is All You Need: Democratising Cardiac Imaging with LLMs.</strong><br>
@@ -244,16 +189,6 @@
             <div>M.B.B.S. (Bachelor of Medicine, Bachelor of Surgery)</div>
             <div style="font-size: 0.9rem; color: #555;">Rajiv Gandhi University of Health Sciences, Karnataka </div>
         </div>
-    </section>
-
-    <section>
-        <h2>Technical Competencies</h2>
-        <p>
-            <strong>Programming and ML:</strong>  Python, Scikit-learn, Applied Machine Learning, Feature Engineering, Model Evaluation..<br>
-            <strong>Clinical AI:</strong> LLM Evaluation, AI Benchmarking, Clinical Data Analysis, Computer Vision, Biosignal Processing.<br>
-            <strong>Research and Statistics:</strong> Biostatistics, Diagnostic Model Validation, Experimental Design, Scientific Writing.<br>
-            <strong>Development:</strong> Rapid prototyping, Android/Kotlin/Github
-        </p>
     </section>
 
     <section aria-labelledby="writing-heading">
